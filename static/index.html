@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Whiteboard Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <main class="whiteboard-section">
+            <header class="toolbar">
+                <div class="tool-group">
+                    <button id="btn-draw" class="tool-btn active" title="Draw">✏️ Draw</button>
+                    <button id="btn-erase" class="tool-btn" title="Erase">🧽 Erase</button>
+                    <button id="btn-clear" class="tool-btn danger" title="Clear Canvas">🗑️ Clear</button>
+                </div>
+                <div class="tool-group">
+                    <button id="btn-discuss" class="action-btn" title="Discuss with AI">✨ Discuss with AI</button>
+                </div>
+            </header>
+
+            <div class="canvas-container">
+                <canvas id="whiteboard"></canvas>
+            </div>
+        </main>
+
+        <aside class="chat-panel">
+            <header class="chat-header">
+                <h2>Gemini Assistant</h2>
+                <div id="connection-status" class="status connected">●</div>
+            </header>
+
+            <div id="chat-messages" class="messages-container">
+                <div class="message ai-message">
+                    <div class="avatar">✨</div>
+                    <div class="content">Hello! I'm Gemini. Draw something on the whiteboard and click "Discuss with AI"
+                        or type a message below.</div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <textarea id="chat-input" placeholder="Type a message... (Press Enter to send)" rows="1"></textarea>
+                <button id="btn-send" class="send-btn">➤</button>
+            </div>
+        </aside>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
